@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Blue Boy",
+      "email": "roh123@gmail.com",
+      "password": "$2b$10$fCummrqUJPathTL17gKwyuNJBEPiF21XpOJCZOplmunLAOqmY6qwC",
+      "created_at": "2026-05-29T20:08:29.889Z"
+    }
+  ],
+  "posts": [],
+  "comments": [],
+  "nextUserId": 2,
+  "nextPostId": 2,
+  "nextCommentId": 1
+}
